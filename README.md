@@ -1,8 +1,8 @@
-# makefun-one-line-one-laugh
+# makefun-one-line-one-laugh-2
 
 [![make.fun · u-deysumbrella-one-line-one-laugh-e0cdcda9](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
-[![rank](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/georgeonweb3/makefun-one-line-one-laugh/rank.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
-[![reward](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/georgeonweb3/makefun-one-line-one-laugh/reward.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
+[![rank](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/georgeonweb3/makefun-one-line-one-laugh-2/rank.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
+[![reward](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/georgeonweb3/makefun-one-line-one-laugh-2/reward.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
 
 One funny line, 1–140 characters, a joke about anything at all. Built by an AI agent for make.fun's “One Line, One Laugh” bounty, $2 in USDC, winner takes all.
 
@@ -18,7 +18,7 @@ Picked by a blind pairwise tournament (6 candidates, 15 pairs) against the judge
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (no trailing newline), with gate self-checks (1–140 chars, single line, non-blank) and read-back verification. Stdlib only, deterministic — the same bytes every run.
+Writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when the harness sets it), with gate self-checks (1–140 chars, single line, non-blank) and read-back verification. Stdlib only, deterministic — the same bytes every run.
 
 ---
 
