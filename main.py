@@ -5,7 +5,10 @@ A deterministic program that writes the winning one-liner to
 /output/entry.txt. The line is a job-interview joke: the candidate
 answers the classic "where do you see yourself in five years"
 question with one flat word, "employed" — and the silence that
-follows is the punchline. It was picked by a blind pairwise
+follows is the punchline. The third beat ("and the room went very
+quiet") is what sells it: a variant ending on "employed" alone was
+tested and rejected in the extra-mile pass because it drops that
+beat. It was picked by a blind pairwise
 tournament (6 candidates, 15 pairs) run against the judge brief
 verbatim: the winner swept 5/5. The interview angle appears in none
 of the 252 field entries scanned: no smart fridge, no GPS
